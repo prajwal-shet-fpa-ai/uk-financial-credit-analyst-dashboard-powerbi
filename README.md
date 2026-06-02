@@ -11,10 +11,10 @@ querying (Project 3), and Power BI for visual reporting (this project).
 ## Dashboard Preview
 
 ### Supermarket Sector page
-![Supermarket Sector dashboard](dashboard_supermarket_page.png)
+![Supermarket Sector dashboard](dashboard_supermarket.png)
 
 ### SME Portfolio page
-![SME Portfolio dashboard](dashboard_sme_page.png)
+![SME Portfolio dashboard](dashboard_sme.png)
 ## Key Findings
 
 - **Supermarket Sector page — margin and scale tell different stories.**
