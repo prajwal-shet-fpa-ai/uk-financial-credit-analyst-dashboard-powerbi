@@ -8,7 +8,13 @@ sector profitability and UK SME portfolio risk segmentation by sector risk band.
 This is the fourth portfolio project in a series demonstrating the full junior
 analyst stack — Python for analysis (Projects 1 and 2), SQL for structured
 querying (Project 3), and Power BI for visual reporting (this project).
+## Dashboard Preview
 
+### Supermarket Sector page
+![Supermarket Sector dashboard](dashboard_supermarket_page.png)
+
+### SME Portfolio page
+![SME Portfolio dashboard](dashboard_sme_page.png)
 ## Key Findings
 
 - **Supermarket Sector page — margin and scale tell different stories.**
